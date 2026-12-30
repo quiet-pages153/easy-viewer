@@ -1,5 +1,5 @@
 // 쉬운뷰어 서비스워커. 버전은 build.py가 넣는다.
-const APP = 'easy-viewer', CACHE = APP + '-5';
+const APP = 'easy-viewer', CACHE = APP + '-6';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => e.waitUntil((async () => {
